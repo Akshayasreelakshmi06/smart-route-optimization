@@ -1,0 +1,13 @@
+VERSION 3 IMPLEMENTATION NOTES
+
+The project continues to use A* Search, NetworkX, heapq and Tkinter as described in the team's presentation.
+
+New V3 feature:
+Each road has a static demonstration traffic state (Low, Medium or High). The routing cost is distance multiplied by a traffic factor. This allows A* to prefer an efficient route when a shorter road has heavier simulated traffic.
+
+Traffic factors:
+Low = 1.00
+Medium = 1.25
+High = 1.60
+
+The traffic data is simulated/static for the college prototype. Real-time traffic, GPS/live location and dynamic road-condition updates remain future enhancements.
